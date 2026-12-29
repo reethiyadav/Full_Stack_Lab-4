@@ -1,0 +1,2 @@
+Welcome to Git Collaboration.
+This is the original content.
