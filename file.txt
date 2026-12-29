@@ -1,2 +1,3 @@
 Welcome to Git Collaboration.
 This is the original content.
+This project is developed by User 2.
