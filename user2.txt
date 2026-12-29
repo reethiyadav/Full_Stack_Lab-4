@@ -1,0 +1,2 @@
+Hello, this is User 2.
+I am also working on the GitHub project.
