@@ -1,0 +1,2 @@
+This is my uncommitted work.
+I will temporarily save it using Git stash.
